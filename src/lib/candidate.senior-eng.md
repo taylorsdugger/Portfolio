@@ -1,9 +1,11 @@
 # Candidate Profile — Senior Product Engineer
 
 ## Summary
+
 Senior Software Engineer with 8+ years of experience designing, building, and scaling customer-facing and backend systems in production B2B environments. Strong focus on reliability, performance, testability, and operational excellence. Experienced technical lead who works closely with product and design while coaching engineers and driving delivery quality.
 
 ## Core Strengths
+
 - Owning systems end-to-end from design through production support
 - Translating product requirements into scalable, maintainable solutions
 - Improving system reliability, performance, and observability
@@ -13,16 +15,18 @@ Senior Software Engineer with 8+ years of experience designing, building, and sc
 ## Professional Experience
 
 ### Chronograph — Senior Software Engineer II
-*2026–Present*
 
-- Engineer on the Admin Vault team, building the internal staff tooling that powers Chronograph's private-equity portfolio-monitoring platform.
-- Own features across the Smart Capture pipeline — ML-assisted extraction and tagging of financial metrics from PE fund documents — and the multi-tenant push/pull system that distributes fund data to client tenants.
+_2026–Present_
+
+- Engineer, building the internal staff tooling that powers Chronograph's private-equity portfolio-monitoring platform.
+- Own features across the ML-assisted pipeline that extracts and tags financial metrics from PE fund documents, and the multi-tenant push/pull system that distributes fund data to client tenants.
 - Work across a Ruby on Rails, GraphQL, and React/TypeScript stack on a schema-per-tenant PostgreSQL platform with Sidekiq and AWS Lambda.
 - Shipped UX improvements including single-click balance-sheet tagging (down from 3–4 clicks), tagged-value validation indicators, and AI-tag confirmation flows.
 - Tapped to lead a drag-to-select bulk-edit feature for financial-metric tagging.
 
 ### Field Nation — Staff / Senior Software Engineer (Team Lead)
-*2019–2026*
+
+_2019–2026_
 
 - Led and mentored three cross-functional teams (5–6 engineers each), setting architectural direction and delivery standards that improved stability, predictability, and engineering efficiency.
 - Designed, delivered, and scaled multiple microservices, including modernization of event-driven messaging systems.
@@ -35,7 +39,8 @@ Senior Software Engineer with 8+ years of experience designing, building, and sc
 - Served as Scrum Master, leading sprint planning, backlog refinement, retrospectives, and delivery coordination.
 
 ### C.H. Robinson — Software Engineer I / II
-*2017–2019*
+
+_2017–2019_
 
 - Engineering lead on a B2B product for global supply chain visibility.
 - Helped scale the product to support >500% growth in client usage.
@@ -46,6 +51,7 @@ Senior Software Engineer with 8+ years of experience designing, building, and sc
 ## Technical Experience
 
 ### Languages & Frameworks
+
 - TypeScript, JavaScript
 - Node.js
 - React, React Native
@@ -54,6 +60,7 @@ Senior Software Engineer with 8+ years of experience designing, building, and sc
 - .NET / C#
 
 ### Backend & Systems
+
 - REST APIs
 - Event-driven systems (Kafka, RabbitMQ)
 - PostgreSQL, MySQL, MongoDB
@@ -61,6 +68,7 @@ Senior Software Engineer with 8+ years of experience designing, building, and sc
 - Elasticsearch, OpenSearch
 
 ### Cloud & Infrastructure
+
 - AWS
 - Azure
 - Kubernetes
@@ -69,21 +77,25 @@ Senior Software Engineer with 8+ years of experience designing, building, and sc
 - CI/CD (GitHub Actions, Harness)
 
 ### Quality & Observability
+
 - Unit, integration, and end-to-end testing (Jest, Vitest, Playwright, Cucumber)
 - Monitoring and alerting (Datadog, Prometheus)
 
 ### AI & Developer Tooling
+
 - GitHub Copilot
 - LLM-assisted development workflows
-- Evaluation of AI libraries and SDKs for application integration 
+- Evaluation of AI libraries and SDKs for application integration
 
 ## Collaboration & Leadership
+
 - Mentored junior and mid-level engineers
 - Led technical design discussions and reviews
 - Worked closely with PMs and designers on roadmap execution
 - Balanced delivery speed with long-term system health
 
 ## Explicit Gaps / Constraints
+
 - No research-focused ML or data science background
 - No low-level infrastructure or kernel-level work
 - No claims beyond what is explicitly stated in this profile

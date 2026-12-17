@@ -14,7 +14,7 @@ const workExperience: WorkExperience[] = [
     title: "Senior Software Engineer II",
     dates: "2026–Present",
     description:
-      "Senior Software Engineer II on the Admin Vault team, building the internal tooling that powers Chronograph's private-equity portfolio-monitoring platform. Own features across the Smart Capture pipeline - ML-assisted extraction and tagging of financial metrics from PE fund documents, and the multi-tenant push/pull system that distributes fund data to client tenants across a Rails, GraphQL, and React/TypeScript stack. Shipped UX wins including single-click balance-sheet tagging (down from 3–4 clicks), tagged-value validation indicators, and AI-tag confirmation flows, and was tapped to lead a drag-to-select bulk-edit feature for financial-metric tagging.",
+      "Full-stack engineer on a B2B SaaS platform, working across a Rails, GraphQL, and React/TypeScript stack.",
   },
   {
     company: "Field Nation",
